@@ -6,23 +6,6 @@
 <title>LaCoffee Gelateria &amp; Cafeteria — Conselheiro Lafaiete, MG</title>
 <meta name="description" content="Café especial, gelato artesanal e confeitaria de excelência no Centro de Conselheiro Lafaiete. Terça a domingo, das 13h às 20h.">
 <meta name="theme-color" content="#173f35">
-<link rel="canonical" href="https://lacoffee-brown.vercel.app/">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" href="/favicon.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="LaCoffee Gelateria &amp; Cafeteria">
-<meta property="og:title" content="LaCoffee Gelateria &amp; Cafeteria — Conselheiro Lafaiete, MG">
-<meta property="og:description" content="Café especial, gelato artesanal e confeitaria de excelência no Centro de Conselheiro Lafaiete. Terça a domingo, das 13h às 20h.">
-<meta property="og:url" content="https://lacoffee-brown.vercel.app/">
-<meta property="og:image" content="https://lacoffee-brown.vercel.app/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="LaCoffee Gelateria &amp; Cafeteria — Conselheiro Lafaiete, MG">
-<meta name="twitter:description" content="Café especial, gelato artesanal e confeitaria de excelência no Centro de Conselheiro Lafaiete.">
-<meta name="twitter:image" content="https://lacoffee-brown.vercel.app/og.jpg">
-
 <script>document.documentElement.classList.add("js")</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..650;1,9..144,300..650&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -53,8 +36,8 @@ nav.abas a[aria-selected="true"]{background:var(--verde);color:var(--creme)}
 .hero{position:relative;height:300svh;background:var(--espresso)}
 .palco{position:sticky;top:65px;height:calc(100svh - 65px);overflow:clip}
 #filme{position:absolute;inset:0;width:100%;height:100%}
-.veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,7,.34),transparent 34%,transparent 52%,rgba(20,12,7,.72));pointer-events:none}
-.hero-txt{position:absolute;left:0;right:0;bottom:0;padding:0 20px calc(34px + env(safe-area-inset-bottom));color:#fff;max-width:1240px;margin:auto}
+.veu{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,12,7,.30),transparent 30%,rgba(20,12,7,.16) 54%,rgba(20,12,7,.78));pointer-events:none}
+.hero-txt{position:absolute;left:0;right:0;bottom:0;padding:0 20px calc(48px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));color:#fff;max-width:1240px;margin:auto;text-align:left}
 .eyebrow{font-size:12px;letter-spacing:.3em;font-weight:800;text-transform:uppercase;color:var(--dourado2)}
 .faixas{position:relative;min-height:190px;margin-top:10px}
 .faixa{position:absolute;left:0;right:0;bottom:0;opacity:0;transform:translateY(18px);pointer-events:none}
@@ -62,7 +45,7 @@ nav.abas a[aria-selected="true"]{background:var(--verde);color:var(--creme)}
 .faixa h1 i,.faixa h2 i{color:var(--dourado2)}
 .faixa p{margin-top:14px;font-size:17px;line-height:1.55;max-width:46ch;color:rgba(255,255,255,.92)}
 .cta{display:inline-flex;align-items:center;min-height:54px;padding:14px 28px;border-radius:999px;background:var(--dourado2);color:var(--espresso);text-decoration:none;font-weight:800;margin-top:20px;border:0;box-shadow:0 14px 30px rgba(0,0,0,.3)}
-.cta.ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);box-shadow:none;margin-left:10px}
+.cta.ghost{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.55);box-shadow:none;margin-left:10px;color:#fff}
 .progresso{position:absolute;left:20px;right:20px;bottom:14px;height:2px;background:rgba(255,255,255,.28)}
 .progresso i{display:block;height:100%;background:var(--dourado2);transform-origin:0 50%;transform:scaleX(0)}
 .role{position:absolute;right:22px;top:96px;color:#fff;font-size:11px;letter-spacing:.3em;font-weight:800;writing-mode:vertical-rl;text-transform:uppercase;opacity:.85}
@@ -202,7 +185,21 @@ footer a{color:var(--dourado2);font-weight:700;display:inline-flex;min-height:44
 @media(max-width:640px){
  .bar{padding:10px 14px;gap:10px}.marca b{font-size:24px}.marca span{font-size:8px;letter-spacing:.26em}
  nav.abas a{padding:10px 12px;font-size:14px}.wa{padding:11px 13px;font-size:14px}.wa em{display:none}
- .faixas{min-height:225px}.faixa h1,.faixa h2{font-size:40px}.faixa p{font-size:16px}.cta.ghost{margin-left:0}
+ /* mobile: UM filme só em tela cheia, taça inteira na parte superior;
+    textos do scroll sobre o hero, ancorados no canto inferior esquerdo,
+    sobre o degradê que funde o quadro no espresso — sem painel sólido */
+ .palco{display:block;background:linear-gradient(180deg,#7a4a24 0%,#3a2110 52%,#170d07 78%)}
+ #filme{position:absolute;inset:0;width:100%;height:100%}
+ .veu{display:block;background:linear-gradient(0deg,rgba(23,13,7,.84) 0%,rgba(23,13,7,.64) 24%,rgba(23,13,7,.26) 48%,rgba(23,13,7,0) 67%),linear-gradient(90deg,rgba(23,13,7,.34),rgba(23,13,7,0) 60%)}
+ .hero-txt{position:absolute;left:0;right:0;bottom:0;padding:0 20px calc(44px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));text-align:left}
+ .hero-txt .eyebrow{font-size:min(11px,2.9vw);letter-spacing:.2em;white-space:nowrap}
+ .faixas{min-height:0;margin-top:8px}
+ .faixa h1,.faixa h2{font-size:40px;max-width:10ch}
+ .faixa p{font-size:16px;margin-top:10px;max-width:36ch}
+ /* os dois botões da última faixa cabem numa linha só, sem corte */
+ .faixa .cta{font-size:14.5px;padding:12px 18px;min-height:50px;margin-top:16px;margin-right:8px;white-space:nowrap}
+ .cta.ghost{margin-left:0;margin-right:0;padding:12px 16px}
+ .progresso{bottom:18px}
  .numeros{grid-template-columns:1fr;gap:8px}
  .grid{grid-template-columns:1fr 1fr;gap:14px}.item{border-radius:20px}.item-body{padding:14px 14px 16px}.item h4{font-size:19px}.item p{font-size:14px}.pedir{padding:11px 18px}
  form{padding:26px 20px}.role{display:none}
@@ -213,7 +210,7 @@ footer a{color:var(--dourado2);font-weight:700;display:inline-flex;min-height:44
  .teaser img{transform:none;transition:none}
 }
 </style>
-</head>
+<meta property="og:type" content="website"><meta property="og:site_name" content="LaCoffee Gelateria &amp; Cafeteria"><meta property="og:title" content="LaCoffee Gelateria &amp; Cafeteria — Conselheiro Lafaiete, MG"><meta property="og:description" content="Café especial, gelato artesanal e confeitaria de excelência no Centro de Conselheiro Lafaiete. Terça a domingo, das 13h às 20h."><meta property="og:url" content="https://lacoffee-brown.vercel.app/"><meta property="og:image" content="https://lacoffee-brown.vercel.app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://lacoffee-brown.vercel.app/og.jpg"><link rel="canonical" href="https://lacoffee-brown.vercel.app/"><link rel="icon" href="/favicon.ico"></head>
 <body>
 <div id="splash" aria-hidden="true"><div class="logo">La<i>Coffee</i></div><div class="trilho"><i id="splash-barra"></i></div><p>Preparando a casa</p></div>
 <header><div class="bar">
@@ -229,9 +226,9 @@ footer a{color:var(--dourado2);font-weight:700;display:inline-flex;min-height:44
 <main id="conteudo">
 <div id="painel-inicio" role="tabpanel">
  <!-- HERO FILME -->
- <section class="hero" id="hero" aria-label="LaCoffee — taça de sobremesa no salão da casa">
+ <section class="hero" id="hero" aria-label="LaCoffee — taça de sobremesa sendo montada camada a camada">
   <div class="palco">
-   <canvas id="filme" role="img" aria-label="Filme: taça de sobremesa com chocolate e morango sobre mesa de mármore, câmera orbitando devagar"></canvas>
+   <canvas id="filme" role="img" aria-label="Filme: taça vazia sendo montada camada a camada — creme, morangos, chantilly e chocolate — com ondas de creme e chocolate ao fundo e calda escorrendo no final"></canvas>
    <div class="veu"></div><div class="role">Role para descobrir</div>
    <div class="hero-txt">
     <p class="eyebrow">Gelateria · Cafeteria · Confeitaria</p>
@@ -269,29 +266,29 @@ footer a{color:var(--dourado2);font-weight:700;display:inline-flex;min-height:44
   <h2 class="titulo reveal">Três frentes.<br>Uma <i>assinatura.</i></h2>
  </div></section>
  <div class="assinaturas">
-  <article class="capitulo"><img class="pos-taca" src="assets/img-01-8ccc2e0e6f94.webp" alt="Taça de sobremesa em camadas com chocolate e morango" width="1100" height="1375" loading="lazy">
+  <article class="capitulo"><img class="pos-taca" src="assets/img-01-af01cd331297.webp" alt="Taça de sobremesa em camadas com chocolate e morango" width="1100" height="1375" loading="lazy">
    <div class="veu-cap"></div><div class="corpo reveal"><div class="corpo-in">
    <p class="num">01 · Gelateria</p><h3>Gelato artesanal</h3>
    <p>Vitrine rotativa, sabores que entram e saem — a cuba de hoje nem sempre é a de amanhã.</p>
    <button type="button" data-aba="cardapio" data-cat="cat-gelatos">Ver gelatos →</button></div></div></article>
-  <article class="capitulo dir"><img class="pos-croissant" src="assets/img-02-7ec1019e58d1.webp" alt="Croissant recheado da casa em prato branco" width="1100" height="1294" loading="lazy">
+  <article class="capitulo dir"><img class="pos-croissant" src="assets/img-02-650608f06e8d.webp" alt="Croissant recheado da casa em prato branco" width="1100" height="1294" loading="lazy">
    <div class="veu-cap"></div><div class="corpo reveal"><div class="corpo-in">
    <p class="num">02 · Confeitaria</p><h3>Confeitaria de excelência</h3>
    <p>Do bolo Matilda ao croissant recheado, finalização à mão, detalhe a detalhe.</p>
    <button type="button" data-aba="cardapio" data-cat="cat-confeitaria">Ver confeitaria →</button></div></div></article>
-  <article class="capitulo"><img class="pos-chemex" src="assets/img-03-8e915824d55f.webp" alt="Café especial coado na Chemex" width="1000" height="1175" loading="lazy">
+  <article class="capitulo"><img class="pos-chemex" src="assets/img-03-650906b53241.webp" alt="Café especial coado na Chemex" width="1000" height="1175" loading="lazy">
    <div class="veu-cap"></div><div class="corpo reveal"><div class="corpo-in">
    <p class="num">03 · Cafeteria</p><h3>Café especial</h3>
    <p>Coado com calma para acompanhar o doce — e a conversa.</p>
    <button type="button" data-aba="cardapio" data-cat="cat-bebidas">Ver cafés →</button></div></div></article>
  </div>
 
- <section class="panoramica"><img src="assets/img-04-c1ba5dd61dd5.webp" alt="Bebida gelada de frutas vermelhas com chantilly" width="1100" height="1374" loading="lazy">
+ <section class="panoramica"><img src="assets/img-04-ca5b1ccf28f3.webp" alt="Bebida gelada de frutas vermelhas com chantilly" width="1100" height="1374" loading="lazy">
   <div class="veu2"></div><div class="txt reveal"><p class="eyebrow">Antes da primeira colher</p>
   <h2>O desejo começa no olhar.</h2><p class="lede-p">O público come primeiro com os olhos — por isso cada item do cardápio tem foto.</p>
   <button type="button" class="cta" data-aba="cardapio">Abrir o cardápio</button></div></section>
 
- <section class="capitulo com-painel oficio"><img class="pos-preparo" src="assets/img-05-ec9008ad8ee5.webp" alt="Finalização manual de croissant recheado" width="1100" height="1293" loading="lazy">
+ <section class="capitulo com-painel oficio"><img class="pos-preparo" src="assets/img-05-f07df4e0bbe0.webp" alt="Finalização manual de croissant recheado" width="1100" height="1293" loading="lazy">
   <div class="painel reveal"><p class="rotulo">O ofício</p><h2 class="titulo">Feito à mão,<br>detalhe a <i>detalhe.</i></h2>
    <div class="lista">
     <div><b>01</b><div><h3>A mão</h3><p>Finalização manual, como no croissant da foto.</p></div></div>
@@ -299,7 +296,7 @@ footer a{color:var(--dourado2);font-weight:700;display:inline-flex;min-height:44
     <div><b>03</b><div><h3>O detalhe</h3><p>Do pão de queijo com doce de leite ao conezinho crocante sobre o gelato.</p></div></div>
    </div></div></section>
 
- <section class="capitulo com-painel dir"><img class="pos-cone" src="assets/img-06-c1ae754b074a.webp" alt="Cone de gelato diante da marca dourada da casa" width="864" height="960" loading="lazy">
+ <section class="capitulo com-painel dir"><img class="pos-cone" src="assets/img-06-71b1e8a990a7.webp" alt="Cone de gelato diante da marca dourada da casa" width="864" height="960" loading="lazy">
   <div class="painel reveal"><p class="rotulo">A experiência</p><h2 class="titulo">Sente-se. Desacelere.<br><i>Aprecie o agora.</i></h2>
    <p class="lede">Ambiente para conversa longa e confraternização, com livros da casa para ler no local. E se preferir, peça pelo WhatsApp: a casa faz delivery.</p>
    <a class="cta" href="#encomenda" style="background:var(--verde)">Fazer um pedido</a></div></section>
@@ -312,10 +309,10 @@ footer a{color:var(--dourado2);font-weight:700;display:inline-flex;min-height:44
  <section class="bloco" style="padding-bottom:0"><div class="wrap">
   <p class="rotulo reveal">Cardápio</p><h2 class="titulo reveal">Escolha com <i>calma.</i></h2></div>
   <div class="teaser">
-   <button type="button" data-aba="cardapio" data-cat="cat-gelatos"><img src="assets/img-07-8d7c87e2e0be.webp" alt="Gelato de pistache estilo Dubai" width="720" height="720" loading="lazy"><span>Gelatos<small>Ver no cardápio →</small></span></button>
-   <button type="button" data-aba="cardapio" data-cat="cat-confeitaria"><img src="assets/img-08-4f525cbc3d2e.webp" alt="Bolo Matilda com ganache" width="720" height="720" loading="lazy"><span>Confeitaria<small>Ver no cardápio →</small></span></button>
-   <button type="button" data-aba="cardapio" data-cat="cat-bebidas"><img src="assets/img-09-3f0c83fc10b2.webp" alt="Milk-shake de Oreo" width="720" height="720" loading="lazy"><span>Cafés &amp; bebidas<small>Ver no cardápio →</small></span></button>
-   <button type="button" data-aba="cardapio" data-cat="cat-salgados"><img src="assets/img-10-affba9e5aae6.webp" alt="Croissant salgado da casa" width="720" height="720" loading="lazy"><span>Salgados<small>Ver no cardápio →</small></span></button>
+   <button type="button" data-aba="cardapio" data-cat="cat-gelatos"><img src="assets/img-07-8694b78ca5f2.webp" alt="Gelato de pistache estilo Dubai" width="720" height="720" loading="lazy"><span>Gelatos<small>Ver no cardápio →</small></span></button>
+   <button type="button" data-aba="cardapio" data-cat="cat-confeitaria"><img src="assets/img-08-f1b587607f34.webp" alt="Bolo Matilda com ganache" width="720" height="720" loading="lazy"><span>Confeitaria<small>Ver no cardápio →</small></span></button>
+   <button type="button" data-aba="cardapio" data-cat="cat-bebidas"><img src="assets/img-09-1f88aa216792.webp" alt="Milk-shake de Oreo" width="720" height="720" loading="lazy"><span>Cafés &amp; bebidas<small>Ver no cardápio →</small></span></button>
+   <button type="button" data-aba="cardapio" data-cat="cat-salgados"><img src="assets/img-10-af7484039168.webp" alt="Croissant salgado da casa" width="720" height="720" loading="lazy"><span>Salgados<small>Ver no cardápio →</small></span></button>
   </div></section>
 </div><!-- /inicio -->
 
@@ -334,58 +331,58 @@ footer a{color:var(--dourado2);font-weight:700;display:inline-flex;min-height:44
   <p class="filtro-status" id="filtro-status" aria-live="polite">Mostrando todo o cardápio · 16 itens</p>
  </div></section>
  <div class="wrap"><section class="cat" id="cat-gelatos"><div class="cat-head"><h3>Gelatos</h3><p>A vitrine é rotativa — os sabores do dia você confirma no WhatsApp.</p></div><div class="grid">
-<article class="item"><img src="assets/img-11-f28bee16ed58.webp" alt="Fior di Latte — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-11-aa7c5cf9af9c.webp" alt="Fior di Latte — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Fior di Latte</h4><p>O clássico de leite, também servido sobre o bolo Matilda.</p>
             <button type="button" class="pedir" data-item="Fior di Latte">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-12-2eb52ac1c7b0.webp" alt="Pistache — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-12-ddc3d0e495bc.webp" alt="Pistache — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Pistache</h4><p>Sabor recorrente nas divulgações da casa.</p>
             <button type="button" class="pedir" data-item="Pistache">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-07-8d7c87e2e0be.webp" alt="Pistache estilo Dubai — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-07-8694b78ca5f2.webp" alt="Pistache estilo Dubai — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Pistache estilo Dubai</h4><p>Com kadaif crocante por cima.</p>
             <button type="button" class="pedir" data-item="Pistache estilo Dubai">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-13-a6bc1d4aaadf.webp" alt="Iogurte de baunilha com frutas amarelas — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-13-94fcbe309d01.webp" alt="Iogurte de baunilha com frutas amarelas — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Iogurte de baunilha com frutas amarelas</h4><p>Com geleia de frutas amarelas e conezinho de chocolate branco crocante.</p>
             <button type="button" class="pedir" data-item="Iogurte de baunilha com frutas amarelas">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-14-b8a51265fbc6.webp" alt="Tiramisù — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-14-9c9d711f1bc2.webp" alt="Tiramisù — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Tiramisù</h4><p>O gelato italiano de café, cacau e creme.</p>
             <button type="button" class="pedir" data-item="Tiramisù">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-15-14c43bd842b3.webp" alt="Combinações da casa — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-15-aa47d779f24a.webp" alt="Combinações da casa — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Combinações da casa</h4><p>Escolha dois sabores e monte a sua combinação.</p>
             <button type="button" class="pedir" data-item="Combinações da casa">Pedir este</button></div></article>
 </div><a class="consultar" href="https://wa.me/5531981048747?text=Ol%C3%A1%2C%20LaCoffee!%20Quero%20consultar%20sabores%20e%20valores%20de%20Gelatos.">Consultar sabores e valores no WhatsApp</a></section>
 <section class="cat" id="cat-confeitaria"><div class="cat-head"><h3>Confeitaria</h3></div><div class="grid">
-<article class="item"><img src="assets/img-08-4f525cbc3d2e.webp" alt="Bolo Matilda — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-08-f1b587607f34.webp" alt="Bolo Matilda — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Bolo Matilda</h4><p>Em camadas, com bola de gelato fior di latte e cascata de ganache.</p>
             <button type="button" class="pedir" data-item="Bolo Matilda">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-16-957024bc96a1.webp" alt="Cookie com gelato — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-16-6ff5a71cdfce.webp" alt="Cookie com gelato — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Cookie com gelato</h4><p>Cookie servido com gelato e calda de chocolate.</p>
             <button type="button" class="pedir" data-item="Cookie com gelato">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-17-21697c91ced3.webp" alt="Croissant com gelato — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-17-dcfdbb486c9d.webp" alt="Croissant com gelato — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Croissant com gelato</h4><p>Croissant da casa com gelato e calda de chocolate.</p>
             <button type="button" class="pedir" data-item="Croissant com gelato">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-18-a9f8eeae0518.webp" alt="Croissant doce de morango — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-18-927f783469de.webp" alt="Croissant doce de morango — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Croissant doce de morango</h4><p>A versão doce, recheada com morango.</p>
             <button type="button" class="pedir" data-item="Croissant doce de morango">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-19-692af0dfd66d.webp" alt="Pão de queijo com doce de leite — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-19-bd88c287bec8.webp" alt="Pão de queijo com doce de leite — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Pão de queijo com doce de leite</h4><p>Recheado com doce de leite.</p>
             <button type="button" class="pedir" data-item="Pão de queijo com doce de leite">Pedir este</button></div></article>
 </div><a class="consultar" href="https://wa.me/5531981048747?text=Ol%C3%A1%2C%20LaCoffee!%20Quero%20consultar%20sabores%20e%20valores%20de%20Confeitaria.">Consultar sabores e valores no WhatsApp</a></section>
 <section class="cat" id="cat-bebidas"><div class="cat-head"><h3>Cafés & bebidas</h3></div><div class="grid">
-<article class="item"><img src="assets/img-20-f87afe38faad.webp" alt="Café especial coado — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-20-df4c5380b830.webp" alt="Café especial coado — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Café especial coado</h4><p>Coado na Chemex, para acompanhar o doce sem pressa.</p>
             <button type="button" class="pedir" data-item="Café especial coado">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-21-3a41463566a6.webp" alt="Cafés com leite — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-21-e70a2c55f294.webp" alt="Cafés com leite — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Cafés com leite</h4><p>Latte divulgado pela casa.</p>
             <button type="button" class="pedir" data-item="Cafés com leite">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-22-47cc2fc663ea.webp" alt="Milk-shake Dubai — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-22-15ec2088eff0.webp" alt="Milk-shake Dubai — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Milk-shake Dubai</h4><p>Chocolate ao leite com pistache.</p>
             <button type="button" class="pedir" data-item="Milk-shake Dubai">Pedir este</button></div></article>
-<article class="item"><img src="assets/img-09-3f0c83fc10b2.webp" alt="Milk-shake de Oreo — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-09-1f88aa216792.webp" alt="Milk-shake de Oreo — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Milk-shake de Oreo</h4><p>Milk-shake de Oreo divulgado pela casa.</p>
             <button type="button" class="pedir" data-item="Milk-shake de Oreo">Pedir este</button></div></article>
 </div><a class="consultar" href="https://wa.me/5531981048747?text=Ol%C3%A1%2C%20LaCoffee!%20Quero%20consultar%20sabores%20e%20valores%20de%20Cafés%20&%20bebidas.">Consultar sabores e valores no WhatsApp</a></section>
 <section class="cat" id="cat-salgados"><div class="cat-head"><h3>Salgados</h3></div><div class="grid">
-<article class="item"><img src="assets/img-10-affba9e5aae6.webp" alt="Croissant salgado — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
+<article class="item"><img src="assets/img-10-af7484039168.webp" alt="Croissant salgado — LaCoffee" width="720" height="720" loading="lazy" decoding="async">
             <div class="item-body"><h4>Croissant salgado</h4><p>Recheado com presunto, queijo e geleia.</p>
             <button type="button" class="pedir" data-item="Croissant salgado">Pedir este</button></div></article>
 </div><a class="consultar" href="https://wa.me/5531981048747?text=Ol%C3%A1%2C%20LaCoffee!%20Quero%20consultar%20sabores%20e%20valores%20de%20Salgados.">Consultar sabores e valores no WhatsApp</a></section>
@@ -413,7 +410,7 @@ footer a{color:var(--dourado2);font-weight:700;display:inline-flex;min-height:44
 </div></section>
 
 <section class="visita">
- <img src="assets/img-23-22e1dbefe57c.webp" alt="Croissant salgado com o interior da LaCoffee ao fundo" width="1200" height="959" loading="lazy">
+ <img src="assets/img-23-e7968542be15.webp" alt="Croissant salgado com o interior da LaCoffee ao fundo" width="1200" height="959" loading="lazy">
  <div class="painel reveal"><p class="rotulo">Visite</p><h2 class="titulo">Passe para<br>o <i>doce.</i></h2>
   <dl class="fatos">
    <div><dt>Endereço</dt><dd>Av. Pref. Telesforo Cândido de Rezende, 947<br>Centro · Conselheiro Lafaiete, MG</dd></div>
@@ -506,18 +503,18 @@ document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.c
 var hero=document.getElementById('hero'),canvas=document.getElementById('filme'),ctx=canvas.getContext('2d');
 var faixas=[].slice.call(document.querySelectorAll('.faixa'));
 var barra=document.getElementById('progresso-barra');
-var TOTAL=72,FW=800,FH=450,COLS=6;
-var centros=[];for(var ci=0;ci<TOTAL;ci++)centros.push(.4215-.0635*Math.cos(Math.PI*(ci/(TOTAL-1)*8)/4));
+var TOTAL=90,FW=960,FH=540,COLS=6;
+var centros=[];for(var ci=0;ci<TOTAL;ci++)centros.push(.52);
 var sprites=[],carregados=0,poster=new Image();
 var splash=document.getElementById('splash'),splashBarra=document.getElementById('splash-barra');
 function fimSplash(){splash.classList.add('fim');setTimeout(function(){splash.remove()},700)}
 setTimeout(fimSplash,1600);
-poster.onload=function(){desenhar(quadroAtual,true)};
-poster.src='assets/img-24-05ad81f2f7d2.webp';
-['assets/img-25-68b700e25533.webp','assets/img-26-ccb127d6b943.webp','assets/img-27-65cefd590d61.webp','assets/img-28-232500eb29df.webp'].forEach(function(src,i){
+poster.onload=function(){desenhar(reduzido?TOTAL-1:quadroAtual,true)};
+poster.src='assets/img-24-5923174a8458.webp';
+['assets/img-25-dee9b086939f.webp','assets/img-26-8c8edf6cb7b3.webp','assets/img-27-a44ce3e3904c.webp','assets/img-28-2b336540b806.webp','assets/img-29-364fd5676eaf.webp'].forEach(function(src,i){
   var im=new Image();
-  im.onload=function(){carregados++;splashBarra.style.width=(carregados/4*100)+'%';
-    if(carregados===1)fimSplash();desenhar(quadroAtual,true)};
+  im.onload=function(){carregados++;splashBarra.style.width=(carregados/5*100)+'%';
+    if(carregados===1)fimSplash();desenhar(reduzido?TOTAL-1:quadroAtual,true)};
   im.onerror=function(){carregados++;if(carregados===1)fimSplash()};
   im.src=src;sprites[i]=im;
 });
@@ -540,33 +537,36 @@ function desenhar(qFloat,forcar){
   if(Math.abs(qFloat-ultimoQ)<.01&&!forcar&&W===ultimaLargura)return;
   ultimoQ=qFloat;ultimaLargura=W;
   ctx.setTransform(DPR,0,0,DPR,0,0);
+  /* UM filme só, sem distorção. No mobile o quadro ocupa a parte superior
+     do palco (taça inteira, sem corte lateral) e funde no espresso pelo
+     véu em degradê, onde os textos ficam no canto inferior esquerdo. */
+  var movel=W<700,focoX=movel?.54:.62;
   var f=fonte(q);
-  if(!f){if(poster.complete&&poster.naturalWidth){var pe=Math.max(W/poster.naturalWidth,H/poster.naturalHeight);ctx.drawImage(poster,(W-poster.naturalWidth*pe)/2,(H-poster.naturalHeight*pe)/2,poster.naturalWidth*pe,poster.naturalHeight*pe)}return}
-  if(W<700){
-    /* mobile: fundo desfocado do próprio quadro + filme inteiro, taça nunca cortada */
-    if(!desenhar.mini){desenhar.mini=document.createElement('canvas');desenhar.mini.width=96;desenhar.mini.height=54}
-    var mc=desenhar.mini.getContext('2d');
-    mc.drawImage(f.im,f.sx,f.sy,FW,FH,0,0,96,54);
-    var be=Math.max(W/96,H/54);
-    ctx.imageSmoothingEnabled=true;
-    ctx.drawImage(desenhar.mini,(W-96*be)/2,(H-54*be)/2,96*be,54*be);
-    ctx.fillStyle='rgba(24,14,8,.38)';ctx.fillRect(0,0,W,H);
-    var esc=H/FH*.64,dw2=FW*esc,dh2=FH*esc;
-    var foco2=centros[q]*dw2;
-    var dx2=Math.min(0,Math.max(W-dw2,W*.5-foco2));
-    ctx.drawImage(f.im,f.sx,f.sy,FW,FH,dx2,H*.015,dw2,dh2);
-    return;
-  }
-  /* desktop: cover com foco seguindo a taça */
-  ctx.fillStyle='#241610';ctx.fillRect(0,0,W,H);var escala=Math.min(Math.max(W/FW,H/FH),H/(FH*.94)),dw=FW*escala,dh=FH*escala;
+  var fundo=ctx.createLinearGradient(0,0,0,H);
+  fundo.addColorStop(0,'#7a4a24');fundo.addColorStop(.52,'#3a2110');fundo.addColorStop(.78,'#170d07');fundo.addColorStop(1,'#170d07');
+  ctx.fillStyle=fundo;ctx.fillRect(0,0,W,H);
+  var escala=movel?Math.max(W/FW,H*.68/FH):Math.min(Math.max(W/FW,H/FH),H/(FH*.94)),dw=FW*escala,dh=FH*escala;
   var foco=centros[q]*dw;
-  var dx=Math.min(0,Math.max(W-dw,W*.62-foco));
-  var dy=(H-dh)/2;
-  ctx.drawImage(f.im,f.sx,f.sy,FW,FH,dx,dy,dw,dh);
+  var dx=Math.min(0,Math.max(W-dw,W*focoX-foco));
+  var dy=movel?-H*.03:(H-dh)/2;
+  /* pinta o quadro e, no mobile, prolonga a mesa até o fim do palco
+     espelhando a faixa inferior do quadro: a cor continua exatamente na
+     borda e a imagem segue sob os textos, sem emenda nem faixa sólida */
+  function pintar(fr){
+    ctx.drawImage(fr.im,fr.sx,fr.sy,FW,FH,dx,dy,dw,dh);
+    var base=dy+dh;
+    if(movel&&base<H){
+      ctx.save();ctx.translate(0,2*base);ctx.scale(1,-1);
+      ctx.drawImage(fr.im,fr.sx,fr.sy+FH-24,FW,24,dx,2*base-H,dw,H-base);
+      ctx.restore();
+    }
+  }
+  if(!f){if(poster.complete&&poster.naturalWidth)pintar({im:poster,sx:0,sy:0});return}
+  pintar(f);
   var frac=qFloat-Math.floor(qFloat);
   if(frac>.05&&frac<.95&&Math.abs(alvo-atual)>.0015&&q<TOTAL-1){
     var f2=fonte(q+1);
-    if(f2){ctx.globalAlpha=frac;ctx.drawImage(f2.im,f2.sx,f2.sy,FW,FH,dx,dy,dw,dh);ctx.globalAlpha=1}
+    if(f2){ctx.globalAlpha=frac;pintar(f2);ctx.globalAlpha=1}
   }
 }
 var alvo=0,atual=0,quadroAtual=0,rodando=false,ultimoT=0;
@@ -598,7 +598,7 @@ function loop(t){
 }
 function aoRolar(){
   alvo=reduzido?0:progresso();
-  if(reduzido){aplicar(0);return}
+  if(reduzido){aplicar(0);desenhar(TOTAL-1,true);return}
   if(!rodando){rodando=true;ultimoT=0;requestAnimationFrame(loop)}
 }
 addEventListener('scroll',aoRolar,{passive:true});
