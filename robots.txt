@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://lacoffee.alquimia-digital.workers.dev/sitemap.xml
+Sitemap: https://lacoffee-brown.vercel.app/sitemap.xml
